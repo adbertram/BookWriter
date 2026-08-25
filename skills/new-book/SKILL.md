@@ -32,7 +32,7 @@ books:
 ## Mode B: New book
 
 1. Run the questionnaire below with the operator. Ask questions one at a time or in small numbered batches — whatever keeps momentum. Write answers into `rules.md` as you go.
-2. Determine the data path: default is `<repo>/books/<slug>/`. **Ask the operator where to store the data** — any absolute path is valid (e.g. outside the repo entirely). Create it.
+2. Determine the data path: default is `<repo>/books/<slug>/`. **Ask the operator where to store the data** — any absolute path is valid (e.g. outside the repo entirely). Before creating anything at an operator-chosen external path, probe it: create a test file inside the target parent, wait ~5 seconds, confirm it still exists, then delete it. If the folder vanishes or gets renamed (e.g. cloud-sync "Selective Sync Conflict" churn), STOP and report — never scaffold a book onto unstable storage. Recommend the engine-default `books/` location when any doubt exists.
 3. Scaffold:
 
 ```

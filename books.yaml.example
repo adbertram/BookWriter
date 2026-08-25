@@ -1,0 +1,7 @@
+# Copy this file to books.yaml and fill in your books.
+# books.yaml is machine-local (gitignored) because it contains absolute paths.
+books: []
+# books:
+#   - slug: my-book
+#     title: My Book Title
+#     path: /absolute/path/to/my-book

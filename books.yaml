@@ -1,0 +1,3 @@
+# BookWriter registry: slug -> absolute path of each book's data folder.
+# Managed by skills/new-book. Status never lives here — see each book's status-tracker.md.
+books: []

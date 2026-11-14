@@ -2,7 +2,7 @@
 
 A domain-neutral, harness-agnostic book-production engine you drive with any AI coding agent.
 
-You bring the book. BookWriter brings the operating system: frozen structure, per-chapter plans, status tracking, interview-before-drafting discipline, parking-lot triage, and publication gatekeepers. The agent reads plain markdown files from this repo — no plugins, no installers, no vendor lock-in. Works with Hermes, Claude Code, Codex, or any harness that can read `AGENTS.md` / `CLAUDE.md`.
+You bring the book. BookWriter brings the operating system: frozen structure, per-chapter plans, status tracking, interview-before-drafting discipline, parking-lot triage, and publication gatekeepers. The agent reads plain markdown files from this repo — no plugins, no installers, no vendor lock-in. Works with Claude Code, Codex, or any harness that can read `AGENTS.md` / `CLAUDE.md`.
 
 ## Quick start
 

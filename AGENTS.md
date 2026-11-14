@@ -1,6 +1,6 @@
 # BookWriter
 
-BookWriter is a book-production engine. It is domain-neutral and harness-agnostic: any AI coding agent (Hermes, Claude Code, Codex, or anything else that reads this file) can drive it using nothing but the files in this repository.
+BookWriter is a book-production engine. It is domain-neutral and harness-agnostic: any AI coding agent (Claude Code, Codex, or anything else that reads this file) can drive it using nothing but the files in this repository.
 
 This file is the engine's law. Skills extend it; they never override it.
 
